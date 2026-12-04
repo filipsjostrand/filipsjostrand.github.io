@@ -8637,7 +8637,7 @@ author: {
 // '337
 {
   quote: {
-    sv: [`“Men i din stora barmhärtighet gjorde du inte alldeles slut på dem och övergav fem inte. Ty du är en nådig och barmhärtig Gud.”`],
+    sv: [`“Men i din stora barmhärtighet gjorde du inte alldeles slut på dem och övergav dem inte. Ty du är en nådig och barmhärtig Gud.”`],
     en: [`“But in your great mercy you did not put an end to them or abandon them, for you are a gracious and merciful God.”`]
   },
   author: {
